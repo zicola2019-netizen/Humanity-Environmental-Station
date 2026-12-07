@@ -124,8 +124,8 @@ export default function Page() {
         <h1>Human &amp; Environmental Safety Station</h1>
         <p>
           An ESP32 node publishes temperature, humidity, gas concentration and pulse to ThingSpeak. This
-          page polls the channel every five seconds, plots the last twenty samples, maps where the reading
-          came from, and can send the current values to a language model for a plain-language verdict.
+          page polls the channel every five seconds, plots the last twenty samples, shows the station on a map,
+          and can send the current values to a language model for a plain-language verdict.
         </p>
         <p className="sub">
           {last
